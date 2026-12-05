@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+<title id="title">PX-388 enclosure and component reference</title>
+<desc id="desc">Side and front views of the handheld printer with numbered component callouts and nominal length, width and height.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e5ebf0" stroke-width=".8"/></pattern>
+  <style>text{font-family:Arial,Helvetica,sans-serif;fill:#1c2b39}.blue{fill:#1858b7}.sub{fill:#536675}.label{font-size:16px;font-weight:700;fill:#536675}.shell{stroke:#1c2b39;stroke-width:2.6;stroke-linejoin:round}.seam{stroke:#536675;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}.leader{fill:none;stroke:#1858b7;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.dim{fill:none;stroke:#536675;stroke-width:1.4}.size{font-size:18px;font-weight:bold;fill:#1c2b39}.key{font-size:19px;font-weight:600}.mark{font-size:14px;font-weight:700;fill:white;text-anchor:middle}</style>
+</defs>
+<rect width="1280" height="900" fill="white"/>
+<text x="44" y="42" font-size="20" font-weight="700" class="blue">AIDC GO</text>
+<text x="44" y="93" font-size="48" font-weight="700">PX-388</text>
+<text x="250" y="89" font-size="23">Handheld label printer · component reference</text>
+<text x="1236" y="41" font-size="14" font-weight="700" text-anchor="end" class="sub">NOMINAL ENCLOSURE</text>
+<text x="1236" y="80" font-size="23" font-weight="700" text-anchor="end">185 × 85 × 137 mm</text>
+<path d="M44 114H1236" stroke="#1c2b39" stroke-width="1.6"/>
+<g fill="url(#grid)" stroke="#d3dee6"><rect x="44" y="138" width="734" height="506" rx="3"/><rect x="798" y="138" width="438" height="506" rx="3"/></g>
+<text x="68" y="175" class="label">Side elevation · compartment closed</text>
+<text x="822" y="175" class="label">Front elevation · print outlet</text>
+<!-- Side: front media housing on left, open grip space, battery heel on right. -->
+<g class="shell">
+ <path fill="#d2dce2" d="M159 276Q160 254 175 247L590 247Q602 248 605 258L601 294Q598 302 587 303L310 310L296 323L177 323Q158 320 155 305Z"/>
+ <path fill="#e9eef1" d="M179 251Q183 247 196 247H565L555 254H199L179 259Z"/>
+ <path fill="#c3cfd7" d="M173 306H242Q223 319 222 339L218 474Q218 523 268 548L281 561L240 558Q203 552 187 519Q177 497 176 477L161 329Z"/>
+ <path fill="#d2dce2" d="M222 305Q229 294 250 290L324 289L337 307L342 393Q370 409 381 438Q389 466 373 500Q365 522 345 538Q327 554 298 557Q256 563 232 540Q214 520 212 487L208 354Q208 323 222 305Z"/>
+ <path fill="#e4eaee" d="M238 317Q246 308 262 308H314Q327 309 328 319L331 365Q330 374 319 376L248 383Q233 383 232 371L231 335Q231 325 238 317Z"/>
+ <path fill="#bac9d2" d="M373 510Q395 523 439 515L473 506L491 532L473 549Q434 560 365 562L322 561Q349 554 373 510Z"/>
+ <path fill="#d2dce2" d="M430 304L548 302Q536 316 538 337L564 492L570 519L505 535Q488 532 484 515L461 394Q458 375 445 363Q435 353 433 335Z"/>
+ <path fill="#c1ced6" d="M491 500L556 487Q566 489 569 502L578 546Q579 555 568 560L508 572Q499 572 494 564L485 518Q483 509 491 500Z"/>
+ <path fill="#b6c5ce" d="M426 308L442 308L449 348Q441 354 433 346Z"/>
+ <circle cx="300" cy="478" r="38" fill="#c2cfd7"/><circle cx="300" cy="478" r="27" fill="#e6edf0"/>
+ <rect x="543" y="263" width="27" height="12" rx="6" fill="#b8c8d2"/><rect x="582" y="262" width="15" height="8" rx="4" fill="#718593"/>
+ <path d="M155 283Q147 283 150 299L160 300L164 284Z" fill="#8296a4"/>
+</g>
+<g class="seam"><path d="M177 278Q207 268 213 253M338 297L415 296M467 366Q490 375 508 374M517 330L539 464M497 523L556 511M500 535L560 522M221 386Q239 393 248 408"/><path d="M275 476Q277 458 294 455"/><path d="M501 278H525"/></g>
+<!-- Front: scanning window, label outlet and release centered on media cover. -->
+<g class="shell">
+ <path fill="#d2dce2" d="M900 259Q904 245 916 244L1068 244Q1081 245 1085 261L1090 297L1085 479L1085 531Q1083 548 1069 551L915 551Q902 550 900 537L894 473L892 319L894 285Z"/>
+ <path fill="#bccbd4" d="M913 250H1072L1078 286L1073 316H911L906 283Z"/>
+ <path fill="#ecf0f2" d="M914 326H1072L1071 356H914Z"/>
+ <rect x="926" y="359" width="130" height="17" rx="4" fill="#758b99"/>
+ <path fill="#e4eaed" d="M913 385H1070L1065 469L1060 480V531H922V479L916 468Z"/>
+ <rect x="935" y="259" width="113" height="20" rx="5" fill="#7e919e"/>
+ <circle cx="948" cy="269" r="4.5" fill="#d9e2e7"/><circle cx="965" cy="269" r="5" fill="#c1cfd6"/><rect x="982" y="262" width="53" height="14" rx="3" fill="#ccd7de"/>
+ <path fill="#bbcbd3" d="M920 356H929V382H1055V356H1065V388H920Z"/>
+ <rect x="969" y="406" width="47" height="29" rx="6" fill="#b6c6d0"/>
+</g>
+<g class="seam"><path d="M904 295H1080M925 492H1058M929 513H1054M974 418H1010"/><path d="M900 325V464M1081 325V463"/></g>
+<!-- Nominal extents; only the three published dimensions are annotated. -->
+<g class="dim"><path d="M145 247H116M145 572H116M124 247V572M120 251L128 243M120 576L128 568M149 580V612M605 311V326M605 579V612M149 603H605M145 607L153 599M601 607L609 599M892 563V610M1090 563V610M892 603H1090M888 607L896 599M1086 607L1094 599"/></g>
+<rect x="326" y="590" width="98" height="25" fill="white"/><text x="375" y="609" class="size" text-anchor="middle">185 mm</text>
+<g transform="translate(124 409) rotate(-90)"><rect x="-45" y="-14" width="90" height="24" fill="white"/><text y="5" class="size" text-anchor="middle">137 mm</text></g>
+<rect x="952" y="590" width="78" height="25" fill="white"/><text x="991" y="609" class="size" text-anchor="middle">85 mm</text>
+<g class="leader">
+ <path d="M1040 268H1155M1051 368H1155M1010 420H1155"/>
+ <path d="M154 291L135 273V215H210M210 215H243L262 235V305"/>
+ <path d="M391 250V225L415 205H446M591 266L619 240H654M560 542L602 519H654"/>
+</g>
+<circle cx="1168" cy="268" r="13" fill="#1858b7"/><text x="1168" y="273" class="mark">1</text><circle cx="1168" cy="368" r="13" fill="#1858b7"/><text x="1168" y="373" class="mark">2</text><circle cx="1168" cy="420" r="13" fill="#1858b7"/><text x="1168" y="425" class="mark">3</text><circle cx="210" cy="215" r="13" fill="#1858b7"/><text x="210" y="220" class="mark">4</text><circle cx="459" cy="205" r="13" fill="#1858b7"/><text x="459" y="210" class="mark">5</text><circle cx="667" cy="240" r="13" fill="#1858b7"/><text x="667" y="245" class="mark">6</text><circle cx="667" cy="519" r="13" fill="#1858b7"/><text x="667" y="524" class="mark">7</text><circle cx="60" cy="680" r="13" fill="#1858b7"/><text x="60" y="685" class="mark">1</text><text x="84" y="686" class="key">Multifunction Scan Module</text><circle cx="60" cy="721" r="13" fill="#1858b7"/><text x="60" y="726" class="mark">2</text><text x="84" y="727" class="key">Label Peeling Mechanism</text><circle cx="60" cy="762" r="13" fill="#1858b7"/><text x="60" y="767" class="mark">3</text><text x="84" y="768" class="key">Peeler Cover Release Button</text><circle cx="610" cy="680" r="13" fill="#1858b7"/><text x="610" y="685" class="mark">4</text><text x="634" y="686" class="key">Paper Compartment &amp; Release Button</text><circle cx="610" cy="721" r="13" fill="#1858b7"/><text x="610" y="726" class="mark">5</text><text x="634" y="727" class="key">5.5-inch Display</text><circle cx="907" cy="721" r="13" fill="#1858b7"/><text x="907" y="726" class="mark">6</text><text x="931" y="727" class="key">USB-C Charging Port</text><circle cx="610" cy="762" r="13" fill="#1858b7"/><text x="610" y="767" class="mark">7</text><text x="634" y="768" class="key">Hot-Swappable Battery Base</text><path d="M44 791H1236M44 838H1236" stroke="#c9d5dd"/>
+<text x="44" y="820" font-size="17" class="sub">Nominal enclosure: 185 × 85 × 137 mm</text>
+<text x="1236" y="820" font-size="16" class="sub" text-anchor="end">Peeling mechanism shown for the optional peeler configuration.</text>
+<text x="44" y="869" font-size="14" class="sub">Reconstructed engineering reference diagram from verified specifications; not a machining drawing or certification proof</text>
+<text x="1236" y="870" font-size="17" font-weight="700" class="blue" text-anchor="end">AIDC GO Engineering · R1</text>
+</svg>

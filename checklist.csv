@@ -1,0 +1,11 @@
+id,applies_to,action,acceptance_evidence,disposition,observed_reference
+MEDIA,each roll,Measure full OD and core ID and web and image widths,Measured stock and image fit the selected head and media limits,unrun,
+SENSOR,each stock type,Feed fresh and near-core labels and reload once,Registration and first and last printed fields fit the agreed tolerance,unrun,
+ZPL,ZPL jobs,Archive byte stream and print longest field at native dot width,Decoded text and quiet zones match fixture,unrun,
+CPCL,CPCL jobs,Check page height and bottom field after a cold start,Last field and required graphic are present on physical label,unrun,
+TSPL,TSPL jobs,Record units and gap or centred mark plus direction,Origin and rescan match fixture after reload,unrun,
+EPC,quoted encoder,Isolate one tag and read independently of encoder,Expected encoded bytes and length match the applied tag and job ID,unrun,
+AMBIGUOUS,quoted encoder,Introduce a second test tag,Ambiguous reads are held for reconciliation,unrun,
+SWAP,quoted build,Exchange charged pack with queued and feeding and unacknowledged jobs,Physical counts and host commits match the agreed disposition per job,unrun,
+ROAM,each deployment profile,Cross a cell boundary during a uniquely identified print,Recorded interruption meets agreed limit and host receives one intended commit,unrun,
+REPRINT,each workflow,Withhold acknowledgement and reconcile before authorizing replay,Every original and replacement label is accounted for,unrun,

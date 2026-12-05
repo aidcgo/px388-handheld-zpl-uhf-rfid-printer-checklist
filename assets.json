@@ -1,0 +1,26 @@
+{
+  "px-388-components-enclosure.svg": {
+    "url": "https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/engineering-diagrams/px-388-components-enclosure.svg",
+    "sha256": "763fe0ab7da9a5c29976838e2fca160a368335480e0697c39eb6223a2c88e9f0",
+    "bytes": 8153,
+    "http": 200
+  },
+  "px-388-components-enclosure.webp": {
+    "url": "https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/engineering-diagrams/px-388-components-enclosure.webp",
+    "sha256": "e430eb933aa3b853085687a1c3c076865aa330e2c31f55072d68c8eb3a53ebd4",
+    "bytes": 220744,
+    "http": 200
+  },
+  "workflow.svg": {
+    "url": "https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/px-388/workflow.svg",
+    "sha256": "a5f2ee9c574b2a4ca31781538239ce55f5ed35d1ebb9918c57958a118d1a0de8",
+    "bytes": 3003,
+    "http": 200
+  },
+  "media-power.svg": {
+    "url": "https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/px-388/media-power.svg",
+    "sha256": "62e049247e5e2de28dd29146876f8df57fc31abafa5cd8b23426f201ea46102a",
+    "bytes": 2033,
+    "http": 200
+  }
+}
