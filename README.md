@@ -4,6 +4,8 @@ AIDC GO Team
 
 Can the receiving system account for every physical label after an interrupted job? Run the same anonymized carton through your existing handheld plus belt printer and through the all-in-one sample. Count how many devices need charging, which connection the application recovers, how many labels emerge and how many host records commit. Retain the command bytes and independently measured results for each setup.
 
+Use the [handheld and belt-printer TCO guide](https://www.aidcgo.com/resources/all-in-one-handheld-printer-vs-pda-plus-bluetooth-printer-tco/) to compare the same jobs on both setups. Record time spent changing rolls, restoring a connection and reconciling reprints.
+
 ## Fit the roll and the image
 
 | Selected head | Stock including liner | Maximum image | Full-width raster at 8 dots/mm |
@@ -52,3 +54,11 @@ Use the [product specification](https://www.aidcgo.com/product/aidcgo-px-388/) f
 ## Watch the peeler build
 
 Follow the [32-second PX-388 setup video](https://www.aidcgo.com/product/aidcgo-px-388/#px388-setup-video) to see the battery latch, roll loading and label detection. The [same demonstration in the workflow acceptance guide](https://www.aidcgo.com/solutions/all-in-one-handheld-label-uhf-rfid-printer/#px388-setup-video) puts the dispensing check alongside the other sample tests.
+
+Use the [peeler and tear-off comparison](https://www.aidcgo.com/resources/handheld-peeler-label-detection-vs-tear-off-warehouse/) to check when the next label feeds. For a roll change, use the [head width and dot-count guide](https://www.aidcgo.com/resources/two-inch-vs-four-inch-handheld-thermal-label-printer-sizing/) to check the artwork before loading stock.
+
+## Workflow checks
+
+- For [retail markdowns](https://www.aidcgo.com/solutions/retail-price-markdown-handheld-label-printer/), check whether the instruction applies to the shelf or to one marked-down pack before printing a label.
+- For [replacement apparel hangtags](https://www.aidcgo.com/solutions/apparel-uhf-rfid-hangtag-handheld-encoding/), read the finished tag away from loose stock and compare its EPC with the value authorized for that item.
+- For [3PL receiving and returns](https://www.aidcgo.com/solutions/3pl-warehouse-carton-relabeling-handheld-printer/), trace a replacement carton label back to its original identifier and check that the host recorded the relabeling once.
