@@ -62,3 +62,14 @@ Use the [peeler and tear-off comparison](https://www.aidcgo.com/resources/handhe
 - For [retail markdowns](https://www.aidcgo.com/solutions/retail-price-markdown-handheld-label-printer/), check whether the instruction applies to the shelf or to one marked-down pack before printing a label.
 - For [replacement apparel hangtags](https://www.aidcgo.com/solutions/apparel-uhf-rfid-hangtag-handheld-encoding/), read the finished tag away from loose stock and compare its EPC with the value authorized for that item.
 - For [3PL receiving and returns](https://www.aidcgo.com/solutions/3pl-warehouse-carton-relabeling-handheld-printer/), trace a replacement carton label back to its original identifier and check that the host recorded the relabeling once.
+
+## Español (Latinoamérica)
+
+- [Cambio de cliente en el andén: conciliar la caja con la etiqueta nueva](https://www.aidcgo.com/es/resources/reetiquetado-cajas-3pl-cambio-cliente-anden/)
+- [Rebajas por caducidad: verificar lote y etiqueta en el anaquel](https://www.aidcgo.com/es/resources/etiquetas-anaquel-rebajas-caducidad-verificacion-tienda/)
+- [Etiquetas de dos y cuatro pulgadas: comprobar el margen del último código](https://www.aidcgo.com/es/resources/impresora-etiquetas-dos-cuatro-pulgadas-validar-formato/)
+
+## Português (Brasil)
+
+- [Impressão no coletor ou na cintura: conferir o destino após a troca de turno](https://www.aidcgo.com/pt-br/resources/coletor-com-impressora-etiqueta-ou-impressora-de-cintura/)
+- [Vestuário: gravar a etiqueta substituta e reler o EPC com outro leitor](https://www.aidcgo.com/pt-br/resources/gravacao-epc-etiqueta-vestuario-releitura-independente/)
