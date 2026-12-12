@@ -73,3 +73,11 @@ Use the [peeler and tear-off comparison](https://www.aidcgo.com/resources/handhe
 
 - [Impressão no coletor ou na cintura: conferir o destino após a troca de turno](https://www.aidcgo.com/pt-br/resources/coletor-com-impressora-etiqueta-ou-impressora-de-cintura/)
 - [Vestuário: gravar a etiqueta substituta e reler o EPC com outro leitor](https://www.aidcgo.com/pt-br/resources/gravacao-epc-etiqueta-vestuario-releitura-independente/)
+
+## Deutsch (DACH) · Druckaufträge und Ersatzetiketten am PX-388
+
+Use the same sample job for the shift handover and the print check. For EPC encoding, first confirm the regional UHF option and tag compatibility.
+
+- [Schichtwechsel mit integriertem Drucker und mit Gürteldrucker vergleichen](https://www.aidcgo.com/de/resources/mde-geraet-etikettendrucker-schichtwechsel/)
+- [Neuen EPC auf das Ersatzetikett schreiben und unabhängig gegenlesen](https://www.aidcgo.com/de/resources/rfid-etiketten-epc-schreiben-gegenlesen/)
+- [ZPL auf zwei oder vier Zoll drucken und die Ruhezone am letzten Barcode messen](https://www.aidcgo.com/de/resources/etikettendrucker-druckbreite-zpl-rand-pruefen/)
